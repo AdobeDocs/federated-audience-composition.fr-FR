@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
-workflow-type: ht
+source-git-commit: cff08ca99aa0f02eb593ae2891bc43a42c8fdc0e
+workflow-type: tm+mt
 source-wordcount: '406'
-ht-degree: 100%
+ht-degree: 97%
 ---
 # Conditions préalables et mécanismes de sécurisation {#fac-access}
 
@@ -50,7 +50,7 @@ Vous pouvez découvrir comment créer une connexion avec ces systèmes dans la [
 
 ## Sandbox
 
-Lors de l’achat de la composition d’audiences fédérées, vous avez droit à deux sandbox. Pour toute demande de sandbox supplémentaire, contactez votre représentant ou représentante Adobe.
+Lors de l’achat d’une composition d’audience fédérée, vous avez droit à cinq sandbox. Pour toute demande de sandbox supplémentaire, contactez votre représentant ou représentante Adobe.
 
 Pour afficher la liste de vos sandbox actifs de composition d’audiences fédérées, procédez comme suit :
 
