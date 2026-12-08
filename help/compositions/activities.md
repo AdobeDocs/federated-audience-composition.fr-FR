@@ -428,7 +428,7 @@ Après avoir ajouté vos mappages, vous pouvez sélectionner l’identité princ
 
 De plus, vous pouvez définir l’expiration des données pour l’audience. L’expiration des données détermine le nombre de jours après lesquels l’appartenance à l’audience expirera. L’expiration des données peut aller de 1 à 3 650 jours (10 ans). Par défaut, cette valeur est définie sur 30.
 
-Après avoir enregistré une audience, vous pouvez utiliser l’API Audiences externes pour mettre à jour les propriétés de l’audience externe, y compris étendre sa date d’expiration des données. Étendre la date d’expiration pour conserver les données d’audience au-delà de sa date d’expiration actuelle. Pour plus d’informations, voir [mise à jour d’une audience externe](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#update-audience) et [extension de l’expiration des données pour une audience externe](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration).
+Après avoir enregistré une audience, vous pouvez utiliser l’API Audiences externes pour mettre à jour les propriétés de l’audience externe, y compris étendre sa date d’expiration des données. Étendre la date d’expiration pour conserver les données d’audience au-delà de sa date d’expiration actuelle. Pour plus d’informations, voir [mise à jour d’une audience externe](https://experienceleague.adobe.com/fr/docs/experience-platform/segmentation/api/external-audiences#update-audience) et [extension de l’expiration des données pour une audience externe](https://experienceleague.adobe.com/fr/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration).
 
 +++
 
