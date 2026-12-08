@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
-workflow-type: ht
-source-wordcount: '4385'
-ht-degree: 100%
+source-git-commit: 10dcdd07bea2a69db4f2413faa7979d3c58de318
+workflow-type: tm+mt
+source-wordcount: '4460'
+ht-degree: 98%
 ---
 # Créer des connexions dans l’interface d’utilisation d’Experience Platform
 
@@ -229,6 +229,7 @@ Si vous sélectionnez **[!UICONTROL Authentification simple]**, vous pouvez ajou
 | Champ | Description |
 | ----- | ----------- |
 | Compte de service | Adresse e-mail de votre compte de service. Pour plus d’informations, consultez la [documentation sur le compte de service Google Cloud](https://cloud.google.com/iam/docs/service-accounts-create){target="_blank"}. |
+| Chemin d’accès au fichier de clé | Collez l’intégralité du contenu JSON du fichier de clé du compte de service cloud Google tel que téléchargé depuis Google Cloud. Incluez l’objet JSON entier, de l’accolade ouvrante (`{`) à l’accolade fermante (`}`).<br><br>**Important :** Le champ **Chemin d’accès au fichier de clé** attend le contenu JSON complet du fichier de clé de compte de service, et non un chemin d’accès au fichier. Ne saisissez pas de chemin d’accès au fichier, de contenu JSON partiel ou de version modifiée du fichier de clé. |
 
 Si vous sélectionnez **[!UICONTROL Code d’autorisation OAuth2]**, vous pouvez ajouter les informations de connexion suivantes :
 
@@ -431,7 +432,7 @@ Pour plus d’informations sur la configuration des détails du schéma, consult
 
 Après avoir choisi vos schémas, sélectionnez **[!UICONTROL Suivant]** pour continuer.
 
-## Vérification {#review}
+## Examiner {#review}
 
 La page **[!UICONTROL Vérifier]** s’affiche. Sur cette page, vous pouvez consulter les détails de votre connexion à la base de données fédérée. Si les détails semblent corrects, sélectionnez **[!UICONTROL Terminer]** pour créer la connexion.
 
