@@ -1,13 +1,11 @@
 ---
 title: Se connecter à la composition d’audiences fédérées à l’aide d’une connexion privée
 description: Découvrez comment configurer la composition d’audiences fédérées et vous y connecter à l’aide d’une connexion privée. Cela inclut PrivateLink ou un VPN de site à site.
-source-git-commit: c4096e842caf383dee2e43bc80e18e1ac2036faf
-workflow-type: ht
-source-wordcount: '1634'
-ht-degree: 100%
-
+source-git-commit: 859e692aa812cd1784b0aeeeb1002b6ec7beada0
+workflow-type: tm+mt
+source-wordcount: '1600'
+ht-degree: 96%
 ---
-
 
 # Connectivité privée à la composition d’audiences fédérées
 
@@ -128,7 +126,7 @@ Un VPN de site à site est utilisé pour se connecter en toute sécurité d’Ad
 
 Une fois que vous avez configuré votre passerelle VPN HA GCP et votre routeur cloud, partagez les informations suivantes avec votre représentant ou représentante de l’assistance clientèle Adobe : **passerelle VPN HA GCP**, **URL d’espace de travail Databricks**, **adresse IP Private Service Connect (PSC)** et le **numéro de système autonome (ASN)**.
 
-Grâce à ces informations, Adobe peut établir les tunnels VPN requis pour votre connexion. Après avoir établi les tunnels VPN, Adobe fournit les **adresses IP publiques et privées VPN-Tunnel**, **clés prépartagées**, ainsi qu’un **numéro de système autonome**.
+Grâce à ces informations, Adobe peut établir les tunnels VPN requis pour votre connexion. Après avoir établi les tunnels VPN, Adobe fournit les **adresses IP publiques et privées du tunnel VPN**, les **clés prépartagées**, ainsi qu’un **numéro de système autonome**.
 
 Vous pouvez désormais configurer vos tunnels VPN dans votre compte Google Cloud Platform. Pour plus d’informations, consultez le [guide de création de connexions HA VPN](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws).
 
@@ -146,8 +144,10 @@ Vous pouvez désormais configurer vos tunnels VPN dans votre passerelle VNet Azu
 
 Pour vous connecter à Google BigQuery, vous devez d’abord créer une passerelle VPN haute disponibilité Google Cloud Platform et un routeur cloud.
 
-Une fois que vous avez configuré votre passerelle VPN HA GCP et votre routeur cloud, partagez les informations suivantes avec votre représentant ou représentante de l’assistance clientèle Adobe : **passerelle VPN HA GCP**, **adresse IP Private Service Connect (PSC)** et le **numéro de système autonome (ASN)**.
+Une fois que vous avez configuré votre passerelle VPN HA GCP et votre routeur cloud, partagez les détails suivants avec votre représentant de l’assistance clientèle d’Adobe :
 
-Grâce à ces informations, Adobe peut établir les tunnels VPN requis pour votre connexion. Après avoir établi les tunnels VPN, Adobe fournit les **adresses IP publiques et privées du tunnel VPN**, les **clés prépartagées**, ainsi qu’un **numéro de système autonome**.
+* Détails de la passerelle VPN GCP HA
+* Adresse IP de Private Service Connect (PSC)
+* Numéro de système autonome (ASN)
 
-Vous pouvez désormais configurer vos tunnels VPN dans votre compte Google Cloud Platform. Pour plus d’informations, consultez le [guide de création de connexions VPN HA](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws).
+Vous pouvez désormais configurer les tunnels VPN dans votre compte Google Cloud Platform. Pour plus d’informations, consultez la documentation de Google Cloud dans le [guide de création de connexions VPN HA](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws).
