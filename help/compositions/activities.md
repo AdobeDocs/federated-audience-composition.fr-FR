@@ -8,7 +8,7 @@ product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
 source-git-commit: 062f7f55aafbbe5999c1a0d31ddea542f9b4b75d
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '5480'
 ht-degree: 100%
 ---
@@ -426,7 +426,7 @@ Vous pouvez maintenant spécifier vos mappages pour sélectionner les champs à 
 
 Après avoir ajouté vos mappages, vous pouvez sélectionner l’identité principale et l’espace de noms pour identifier les profils ciblés dans la base de données. Le champ Identité principale permet d’identifier les profils tandis que l’espace de noms d’identité sert de clé pour identifier l’identité.
 
-De plus, vous pouvez définir l’expiration des données pour l’audience. L’expiration des données détermine le nombre de jours après lesquels l’appartenance à l’audience expirera. L’expiration des données peut aller de 1 à 3 650 jours (10 ans).Par défaut, cette valeur est définie sur 30.
+De plus, vous pouvez définir l’expiration des données pour l’audience. L’expiration des données détermine le nombre de jours après lesquels l’appartenance à l’audience expirera. L’expiration des données peut aller de 1 à 3 650 jours (10 ans). Par défaut, cette valeur est définie sur 30.
 
 +++
 
