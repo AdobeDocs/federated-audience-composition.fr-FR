@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/SWOFxsQrWwsWdyiaxZP2H3XuX-E0PfRu2C5zZtX
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
-workflow-type: ht
-source-wordcount: '326'
-ht-degree: 100%
+source-git-commit: 5e66aa3192f15062517a2398f87212c7e7c94622
+workflow-type: tm+mt
+source-wordcount: '388'
+ht-degree: 84%
 ---
 # Utiliser les audiences {#gs-audiences}
 
@@ -27,6 +27,16 @@ Les audiences créées à l’aide de la composition d’audiences fédérées A
 Après l’exécution de la composition, l’audience obtenue est enregistrée dans Adobe Experience Platform en tant qu’audience externe. Elle est disponible dans la plateforme de données de la clientèle en temps réel d’Adobe et/ou Adobe Journey Optimizer.
 
 Vous pouvez activer ces audiences pour n’importe quelle destination prise en charge par Adobe Experience Platform. Découvrir comment utiliser les destinations dans [Adobe Experience Platform](https://experienceleague.adobe.com/fr/docs/experience-platform/destinations/home){target="_blank"}
+
+>[!IMPORTANT]
+>
+>Avant de créer une audience avec une composition d’audience fédérée, assurez-vous que les données sources dans votre entrepôt de données répondent aux exigences d’hygiène des données. Des caractères non pris en charge dans les données sources peuvent entraîner l’échec de la création d’une audience dans Audience Portal.
+>
+>Voici quelques exemples de caractères non pris en charge :
+>* Barre oblique inverse (`\`)
+>* Guillemet double (`"`) dans une valeur
+>* Guillemet double suivi d’une virgule (`"",`), par exemple : `""Nation Wide Financial"", Investment`
+>* Caractères de contrôle tels que `\u0000` et `\u0002`
 
 >[!NOTE]
 >
